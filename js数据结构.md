@@ -22,3 +22,8 @@
 ## 学习JavaScript数据结构与算法（二）：链表   
 [学习JavaScript数据结构与算法（二）：链表](https://segmentfault.com/a/1190000004312208)   
 
+## 学习JavaScript数据结构与算法（三）：集合   
+[学习JavaScript数据结构与算法（三）：集合](https://segmentfault.com/a/1190000004317544)    
+
+## 学习JavaScript数据结构与算法（四）：二叉搜索树   
+[学习JavaScript数据结构与算法（四）：二叉搜索树](https://segmentfault.com/a/1190000004334208)
