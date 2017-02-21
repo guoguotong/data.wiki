@@ -7,3 +7,5 @@
 ### BAT 前端工程师面试对算法一般有怎样的要求？
 [面试算法要求](https://www.zhihu.com/question/28578899)
 
+### javascript中字符串常用操作总结   
+[javascript中字符串常用操作总结](http://riny.net/2012/the-summary-of-javascript-string/)
