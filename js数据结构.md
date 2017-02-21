@@ -27,3 +27,6 @@
 
 ## 学习JavaScript数据结构与算法（四）：二叉搜索树   
 [学习JavaScript数据结构与算法（四）：二叉搜索树](https://segmentfault.com/a/1190000004334208)
+
+## javascript 数组二分查找   
+[javascript 数组二分查找](http://www.zuojj.com/archives/322.html)
