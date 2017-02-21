@@ -18,4 +18,7 @@
 [qiu-deqin](https://github.com/qiu-deqing/FE-interview)
 
 ## typeof返回值    
-6种，string，number, bool, object, undefined, function
+6种，string，number, bool, object, undefined, function   
+
+## arguments   
+类数组对象，Array.prototype.slice.call(arguments)   
