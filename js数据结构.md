@@ -31,5 +31,32 @@
 ## javascript 数组二分查找   
 [javascript 数组二分查找](http://www.zuojj.com/archives/322.html)
 <pre>
+/**
+ * [binarySearch 二分查找]
+ * @param  {[type]} value      [查找元素]
+ * @param  {[type]} arr        [数组]
+ * @param  {[type]} startIndex [开始索引]
+ * @param  {[type]} endIndex   [结束索引]
+ * @return {[type]}            [返回查找元素的索引]
+ */
+function binarySearch(value,arr,startIndex,endIndex) {
+	if(!value|| !(arr instanceof Array)) return;
 
+	var len        = arr.length,
+		startIndex = typeof startIndex === "number" ? startIndex : 0,
+		endIndex   = typeof endIndex   === "number" ? endIndex   : len-1,
+		midIndex   = Math.floor((startIndex + endIndex) / 2),
+		midval     = arr[midIndex];
+
+	if(startIndex > endIndex) return ;
+
+	if(midval === value){
+		return midIndex;
+	}else if (midval > value) {
+		return binarySearch(value, arr, startIndex, midIndex - 1);
+	}else {
+		return binarySearch(value, arr, midIndex + 1, endIndex);
+	}
+}
+console.log(binarySearch(3,[1,2,3,4,5,6,7]));//2
 </pre>
