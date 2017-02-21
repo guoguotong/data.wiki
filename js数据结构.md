@@ -18,3 +18,7 @@
 
 ## 学习JavaScript数据结构与算法（一）：栈与队列   
 [学习JavaScript数据结构与算法（一）：栈与队列](https://segmentfault.com/a/1190000004305771)
+
+## 学习JavaScript数据结构与算法（二）：链表   
+[学习JavaScript数据结构与算法（二）：链表](https://segmentfault.com/a/1190000004312208)   
+
