@@ -12,5 +12,7 @@
 3G：WCDMA、CDMA2000 EVDO、TD-SCDMA   
 4G：LTE   
 
+***
+
 ### 如何学习 SQL 语言？   
 [如何学习 SQL 语言？](https://www.zhihu.com/question/19552975)   
