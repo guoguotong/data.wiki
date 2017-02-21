@@ -30,3 +30,6 @@
 
 ## javascript 数组二分查找   
 [javascript 数组二分查找](http://www.zuojj.com/archives/322.html)
+<pre>
+
+</pre>
