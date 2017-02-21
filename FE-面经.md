@@ -16,3 +16,6 @@
 
 ## 面试题
 [qiu-deqin](https://github.com/qiu-deqing/FE-interview)
+
+## typeof返回值    
+6种，string，number, bool, object, undefined, function
