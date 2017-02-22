@@ -11,7 +11,7 @@
 [javascript中字符串常用操作总结](http://riny.net/2012/the-summary-of-javascript-string/)
 
 ## CSS BFC系列   
-[详说 Cookie, LocalStorage 与 SessionStorage](http://jerryzou.com/posts/cookie-and-web-storage/)  [CSS BFC系列](http://slogeor.com/2016/04/24/bfc-series.html)    
+[CSS BFC系列](http://slogeor.com/2016/04/24/bfc-series.html)    
 [面试系列](http://slogeor.com/2015/06/10/interview.html)
 
 ## 面试题
