@@ -19,6 +19,8 @@
 
 ## typeof返回值    
 6种，string，number, bool, object, undefined, function   
+## 数据类型
+7种，布尔，数字，字符串，数组，对象，null，undefined
 
 ## arguments   
 类数组对象，Array.prototype.slice.call(arguments)   
