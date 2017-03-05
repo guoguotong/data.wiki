@@ -22,7 +22,7 @@
 
 ## 跨域
 [CORS(跨域资源共享 CORS 详解)](http://www.ruanyifeng.com/blog/2016/04/cors.html)  
-[js中几种实用的跨域方法原理详解](http://www.cnblogs.com/2050/p/3191744.html)
+[js中几种实用的跨域方法原理详解](http://www.cnblogs.com/2050/p/3191744.html)  
 [Comet](http://liuwanlin.info/shi-shi-kua-yu-tong-xin-comet/)
 
 ## BAT及各大互联网公司2014前端笔试面试题：JavaScript篇
